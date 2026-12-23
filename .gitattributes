@@ -1,0 +1,10 @@
+* text=auto
+*.html text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.js text eol=lf
+*.wasm binary
+*.data binary
+*.tflite binary
+*.binarypb binary
+*.mp3 binary
